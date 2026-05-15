@@ -1,0 +1,5 @@
+print(70*'=')
+print('\nProdutos com faturamento acima da média')
+media = df_vendas_roupas['Preço por Unidade (R$)'].mean()
+print(f'A media é: {media}')
+print(df_vendas_roupas.loc[df_vendas_roupas['Preço por Unidade (R$)'] >= media])
